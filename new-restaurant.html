@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <title>Servis - Nuevo Restaurante</title>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="logo">Servis<i class="fa-solid fa-martini-glass-citrus"></i></div>
+            
+            <div class="user-actions">
+                <button><i class="fa-regular fa-circle-user"></i></button>
+                <button><i class="fa-solid fa-gear"></i></i></button>
+            </div>
+            
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+        
+        <nav>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="search.html">Búsqueda</a>
+                <a href="new-restaurant.html" class="active">Nuevo Restaurante</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Aviso Deslizante -->
+    <div class="slider-container">
+        <div class="slider-content">
+            <div class="slide">
+                <h2>¡Agrega tu Restaurante!</h2>
+                <p>Forma parte de nuestro exclusivo directorio gastronómico</p>
+            </div>
+            <div class="slide">
+                <h2>Mayor Visibilidad</h2>
+                <p>Llega a miles de clientes potenciales</p>
+            </div>
+            <div class="slide">
+                <h2>Promociones Especiales</h2>
+                <p>Destaca tu restaurante con nuestras ofertas promocionales</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Form Section -->
+    <section class="restaurants-section">
+        <h2 class="section-title">Agregar Nuevo Restaurante</h2>
+        
+        <div class="form-container">
+            <form id="new-restaurant-form">
+                <div class="form-group">
+                    <label for="restaurant-name" class="form-label">Nombre del Restaurante</label>
+                    <input type="text" id="restaurant-name" class="form-input" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="restaurant-description" class="form-label">Descripción</label>
+                    <textarea id="restaurant-description" class="form-textarea" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="restaurant-address" class="form-label">Dirección</label>
+                    <input type="text" id="restaurant-address" class="form-input" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="restaurant-image" class="form-label">Imagen del Restaurante</label>
+                    <input type="file" id="restaurant-image" class="form-input" accept="image/*" required>
+                    <small class="form-help">Selecciona una imagen representativa de tu restaurante (JPG, PNG)</small>
+                </div>
+                
+                <button type="submit" class="submit-button">Agregar Restaurante</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="search.html">Búsqueda</a></li>
+                    <li><a href="new-restaurant.html">Nuevo Restaurante</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Información</h3>
+                <ul>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Sobre Nosotros</a></li>
+                    <li><a href="#">Nuestra Historia</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <ul>
+                    <li><a href="#">Nuestros Socios</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Servis. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
